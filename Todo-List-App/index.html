@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>My Tasks</h1>
+            <p>Organize your day, one task at a time.</p>
+        </header>
+
+        <div class="task-input">
+            <input type="text" id="taskInput"
+                   placeholder="Enter a new task...">
+            <button id="addBtn">+ Add Task</button>
+        </div>
+
+        <div class="task-summary">
+            <div class="summary-card">
+                <span id="totalCount">0</span>
+                <p>Total</p>
+            </div>
+            <div class="summary-card">
+                <span id="pendingCount">0</span>
+                <p>Pending</p>
+            </div>
+            <div class="summary-card">
+                <span id="completedCount">0</span>
+                <p>Completed</p>
+            </div>
+        </div>
+
+        <div class="filters">
+            <button class="filter active" data-filter="all">All</button>
+            <button class="filter" data-filter="pending">Pending</button>
+            <button class="filter" data-filter="completed">Completed</button>
+        </div>
+
+        <ul id="taskList"></ul>
+
+        <p class="footer">Stay focused. Get things done!</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
